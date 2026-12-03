@@ -1,0 +1,67 @@
+# Unity-generated project data and caches
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+[Ee]xported[Oo]bj/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+RecoveryBackups/
+*.cache
+*.log
+sysinfo.txt
+
+# Local IDE state and generated solution files
+.vs/
+.idea/
+.vscode/.ropeproject/
+.vscode/*.code-workspace
+.gradle/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.tmp
+
+# Local Codex/agent/MCP configuration (Unity MCP package remains in Packages)
+/.codex/
+/.agents/
+/.mcp/
+/.unity-mcp/
+/.mcp.json
+/mcp.json
+/mcp_settings.json
+/MCPSettings.json
+**/mcp*.local.json
+**/*mcp*.local.*
+
+# Unity screenshot captures used during development; curated public images live in /Screenshots
+/Assets/Screenshots/
+
+# Build artifacts
+/Build/
+/Builds/
+/ExportedObj/
+/Logs/
+/*.apk
+/*.aab
+/*.unitypackage
+/*.app
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
